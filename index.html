@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Nirman_oG | Growth Specialist</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;scroll-behavior:smooth}
+body{background:linear-gradient(120deg,#021014,#04242b,#03171c,#021014);background-size:400% 400%;color:#e6fffb;overflow-x:hidden;animation:gradientFlow 18s ease infinite}
+.bg-anim{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:-1;overflow:hidden}
+.bg-anim span{position:absolute;display:block;width:8px;height:8px;background:rgba(34,211,238,.35);border-radius:50%;animation:float 18s linear infinite}
+.bg-anim span:nth-child(1){left:10%;animation-duration:20s}
+.bg-anim span:nth-child(2){left:25%;animation-duration:16s}
+.bg-anim span:nth-child(3){left:40%;animation-duration:22s}
+.bg-anim span:nth-child(4){left:55%;animation-duration:18s}
+.bg-anim span:nth-child(5){left:70%;animation-duration:24s}
+.bg-anim span:nth-child(6){left:85%;animation-duration:19s}
+@keyframes gradientFlow{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes float{0%{transform:translateY(100vh) scale(.6);opacity:0}20%{opacity:1}80%{opacity:1}100%{transform:translateY(-10vh) scale(1);opacity:0}}100%{transform:translate(-12%,-12%)}}
+:root{--primary:#06b6d4;--accent:#22d3ee;--glass:rgba(255,255,255,.06);--border:rgba(34,211,238,.25)}
+nav{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:20px 40px;background:rgba(4,26,31,.75);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);z-index:1000}
+nav h3{color:var(--accent);font-weight:800}
+nav a{color:#ccfbf1;text-decoration:none;margin-left:25px;font-weight:500;transition:.3s}
+nav a:hover{color:white}
+section{padding:140px 20px;max-width:1100px;margin:auto}
+h1{font-size:4rem;font-weight:900;background:linear-gradient(to right,#22d3ee,#06b6d4);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+h2{font-size:2rem;margin-bottom:40px;color:var(--accent)}
+.hero p{font-size:1.2rem;margin-top:25px;max-width:700px;opacity:.9}
+.btn{display:inline-block;margin-top:40px;padding:14px 32px;border-radius:12px;background:var(--primary);color:white;text-decoration:none;font-weight:600;transition:.3s}
+.btn:hover{transform:translateY(-4px);box-shadow:0 15px 40px rgba(6,182,212,.5)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+.card{position:relative;background:rgba(4,26,31,.75);border:1px solid rgba(34,211,238,.45);border-radius:18px;padding:30px;backdrop-filter:blur(20px);transition:.4s;opacity:0;transform:translateY(40px);box-shadow:0 15px 45px rgba(0,0,0,.6), inset 0 0 25px rgba(34,211,238,.08);overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;border-radius:18px;padding:1px;background:linear-gradient(120deg,transparent,#22d3ee,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.3;transition:.4s}
+.card:hover::before{opacity:1}
+.card:hover{transform:translateY(-10px) scale(1.02);box-shadow:0 25px 70px rgba(34,211,238,.35),0 0 40px rgba(34,211,238,.25)}
+.card.show{opacity:1;transform:translateY(0)}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.discord-btn{display:inline-block;margin-top:15px;padding:8px 18px;background:#5865F2;color:white;text-decoration:none;border-radius:8px;font-size:.9rem;transition:.3s}
+.discord-btn:hover{background:#4752C4}
+.hire-btn{display:inline-block;margin-top:20px;padding:14px 30px;background:#5865F2;color:white;text-decoration:none;border-radius:12px;font-weight:600;font-size:1rem;transition:.3s;box-shadow:0 10px 30px rgba(88,101,242,.3)}
+.hire-btn:hover{background:#4752C4;transform:translateY(-4px);box-shadow:0 15px 40px rgba(88,101,242,.5)}
+.stats{display:flex;flex-wrap:wrap;gap:40px;margin-top:40px}
+.stat{flex:1;min-width:200px}
+.stat h3{font-size:2.8rem;color:var(--accent)}
+footer{text-align:center;padding:60px 20px;border-top:1px solid var(--border);opacity:.7;font-size:.9rem}
+</style>
+</head>
+<body>
+<nav>
+<h3>Nirman_oG</h3>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+<section class="hero">
+<h1>Growth Specialist</h1>
+<p>Scaling Minecraft networks through community growth, retention systems, leadership and optimized management architecture.</p>
+<a href="#contact" class="btn">Work With Me</a>
+</section>
+<section id="about">
+<h2>About</h2>
+<p>I specialize in Minecraft server growth, management, engagement systems and long‑term scalable communities.</p>
+<div class="stats">
+<div class="stat"><h3 class="counter" data-target="3500">0</h3><p>Peak Player Network</p></div>
+<div class="stat"><h3 class="counter" data-target="8">0</h3><p>Major Networks Managed</p></div>
+<div class="stat"><h3 class="counter" data-target="7000">0</h3><p>Total Community Reach</p></div>
+</div>
+</section>
+<section id="skills">
+<h2>Core Skills</h2>
+<div class="grid">
+<div class="card">Community Growth Strategy</div>
+<div class="card">Network Management</div>
+<div class="card">Player Retention Systems</div>
+<div class="card">Server Administration</div>
+<div class="card">Team Leadership</div>
+<div class="card">Discord Community Management</div>
+</div>
+</section>
+<section id="experience">
+<h2>Experience</h2>
+<div class="grid">
+<div class="card"><strong>AstroMC</strong><br>Owner</div>
+<div class="card"><strong>FireMC</strong><br>Admin<a href="https://discord.gg/firemc" target="_blank" class="discord-btn">Join Discord</a></div>
+<div class="card"><strong>CoreMC</strong><br>Owner</div>
+<div class="card"><strong>IconNetwork</strong><br>Executive<a href="https://discord.gg/Msa9VeMDya" target="_blank" class="discord-btn">Join Discord</a></div>
+<div class="card"><strong>EmeraldMC</strong><br>CEO<a href="https://discord.gg/7amdpeBEPC" target="_blank" class="discord-btn">Join Discord</a></div>
+<div class="card"><strong>HorizonMC</strong><br>Owner</div>
+<div class="card"><strong>FeatherMC</strong><br>Manager</div>
+<div class="card"><strong>RazeMC</strong><br>Moderator<a href="https://discord.gg/2N94w2uSvH" target="_blank" class="discord-btn">Join Discord</a></div>
+</div>
+</section>
+<section id="contact">
+<h2>Hire Me</h2>
+<div class="card show">
+<p style="margin-bottom:25px;line-height:1.6;">Looking to grow or manage your Minecraft server network? Contact me directly for collaborations, management or long‑term partnerships.</p>
+<p><strong>Discord:</strong> _nirman_</p>
+<a href="https://discord.com/users/" class="hire-btn">Contact on Discord</a>
+</div>
+</section>
+<footer>© 2026 Nirman_oG • Elite Growth Specialist</footer>
+<script>
+const cards=document.querySelectorAll('.card');
+window.addEventListener('scroll',()=>{cards.forEach(card=>{if(card.getBoundingClientRect().top < window.innerHeight-100){card.classList.add('show')}})});
+
+// Counter Animation
+const counters=document.querySelectorAll('.counter');
+counters.forEach(counter=>{const update=()=>{const target=+counter.getAttribute('data-target');const count=+counter.innerText;const inc=target/100;if(count<target){counter.innerText=Math.ceil(count+inc);setTimeout(update,20);}else{counter.innerText=target+'+';}};update();});
+
+// Mouse Glow
+const glow=document.createElement('div');
+glow.style.position='fixed';
+glow.style.width='220px';
+glow.style.height='220px';
+glow.style.borderRadius='50%';
+glow.style.pointerEvents='none';
+glow.style.background='radial-gradient(circle, rgba(34,211,238,.25), transparent 60%)';
+glow.style.transform='translate(-50%,-50%)';
+glow.style.zIndex='-1';
+document.body.appendChild(glow);
+window.addEventListener('mousemove',e=>{
+ glow.style.left=e.clientX+'px';
+ glow.style.top=e.clientY+'px';
+});
+
+// 3D Tilt Cards
+cards.forEach(card=>{
+ card.addEventListener('mousemove',e=>{
+  const rect=card.getBoundingClientRect();
+  const x=e.clientX-rect.left;
+  const y=e.clientY-rect.top;
+  const midX=rect.width/2;
+  const midY=rect.height/2;
+  const rotateY=((x-midX)/midX)*6;
+  const rotateX=-((y-midY)/midY)*6;
+  card.style.transform=`rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-10px) scale(1.02)`;
+ });
+ card.addEventListener('mouseleave',()=>{
+  card.style.transform='translateY(0) rotateX(0) rotateY(0)';
+ });
+});
+</script>
+</body>
+</html>
